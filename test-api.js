@@ -2,7 +2,7 @@
 
 /**
  * Project-350 API Automated Test Suite
- * Tests all implemented API endpoints for functionality and data integrity
+ * Tests all implemented kln API endpoints for functionality and data integrity
  */
 
 const axios = require("axios");
