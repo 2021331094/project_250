@@ -1,9 +1,9 @@
 <<<<<<< HEAD
-# Project-350
+# Project-250
 
 ## Overview
 
-**Project-350** is an AI-powered travel assistant that enhances trip planning and post-trip experiences. It offers personalized itinerary generation, expense tracking, real-time translations, and more.
+**Project-250** is an AI-powered travel assistant that enhances trip planning and post-trip experiences. It offers personalized itinerary generation, expense tracking, real-time translations, and more.
 
 ## Features
 
@@ -65,8 +65,8 @@
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/yourusername/Project-350.git
-   cd Project-350
+   git clone https://github.com/yourusername/Project-250.git
+   cd Project-250
    ```
 
 2. **Setup Backend**
@@ -155,7 +155,7 @@ This project is licensed under the MIT License.
 
 ---
 
-🌍 **Make every journey smarter with Project-350!** 🚀
+🌍 **Make every journey smarter with Project-250!** 🚀
 =======
 # pro_250
 >>>>>>> db9834483abcc1b7c937c0c0684d572b256c6dac
